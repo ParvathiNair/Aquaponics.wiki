@@ -1,6 +1,6 @@
 Welcome to the Aquaponics wiki!
 
-All right, so, what are we doing here? What exactly is Aquaponics? What do we intend on doing and how are we going to go about it? It's all in here!
+All right so, what are we doing here? What exactly is Aquaponics? What do we intend on doing and how are we going to go about it? It's all in here!
 
 Let's start with a brief on what Aquaponics is and what this project intends on doing. 
 
