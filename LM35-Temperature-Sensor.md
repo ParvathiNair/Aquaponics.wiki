@@ -1,4 +1,5 @@
 The LM35 series are precision integrated-circuit temperature devices with an output voltage linearly-proportional to the Centigrade temperature.
+
 **FEATURES**
 
 * Calibrated Directly in Celsius (Centigrade)
