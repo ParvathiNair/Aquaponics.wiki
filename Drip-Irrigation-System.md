@@ -2,4 +2,4 @@ Drip irrigation is a technique in which water flows through a filter into specia
 
 Drip irrigation requires little water compared to other irrigation methods. About 40-80 litres per day are needed per 100-200 plants. The small amount of water reduces weed growth and limits the leaching of plant nutrients down in the soil. 
 
-http://www.sswm.info/category/implementation-tools/water-use/hardware/optimisation-water-use-agriculture/drip-irrigation
+[Drip Irrigation ]( http://www.sswm.info/category/implementation-tools/water-use/hardware/optimisation-water-use-agriculture/drip-irrigation)
