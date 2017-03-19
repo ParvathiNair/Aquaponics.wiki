@@ -6,3 +6,5 @@ for better cropping system, fertilizers required for the crops, best crops to cu
 updated to server at regular basis by monitoring soil PH level, Temperature level of the field area etc., By using PC host, crop is
 continuously monitored. Also LCD is used to display the PH, temperature and moisture level. This will improve the cultivation
 method and leads to better productivity.
+
+[Smart Irrigation System ](http://ijesc.org/upload/3462f205e4e78cf2c3e7c042fcd8f0da.Arduino%20Based%20Smart%20Drip%20Irrigation%20System%20Using%20Internet%20of%20Things.pdf)
