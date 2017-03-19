@@ -2,4 +2,4 @@ The Soil Moisture Sensor is pretty straightforward when it comes to hookup. You 
 
 *Small automated watering system is also put up in this link
 
-https://learn.sparkfun.com/tutorials/soil-moisture-sensor-hookup-guide
+[SparkFun Soil Moisture Sensor](https://learn.sparkfun.com/tutorials/soil-moisture-sensor-hookup-guide)
