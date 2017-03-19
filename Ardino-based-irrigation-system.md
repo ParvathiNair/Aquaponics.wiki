@@ -15,4 +15,4 @@ sunlight. The pro-To type reports status of its current conditions and also remi
 The system automation is designed to be assistive to the user. We hope that through this prototype people will enjoy
 having plants without the challenges related to absent or forgetfulness. 
 
-https://www.ijarcsse.com/docs/papers/Volume_4/10_October2014/V4I10-0228.pdf  
+[Smart Irrigation -II](https://www.ijarcsse.com/docs/papers/Volume_4/10_October2014/V4I10-0228.pdf  )
