@@ -3,4 +3,4 @@ A pH Meter is a scientific instrument that measures the hydrogen-ion concentrati
 
 [pH Sensor - Code and Connection](https://www.dfrobot.com/wiki/index.php/PH_meter(SKU:_SEN0161))
 
-![](https://www.dfrobot.com/wiki/images/e/e7/PH_meter_connection1_%281%29.png)
+![](https://www.dfrobot.com/wiki/index.php/File:PH_meter_connection1_(1).png)
