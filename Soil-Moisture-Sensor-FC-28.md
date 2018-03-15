@@ -1,9 +1,9 @@
 * Specifications : 
 
-  1. Input Voltage - 3.3 – 5V
-  2. Output Voltage - 0 – 4.2V
-  3. Input Current - 35mA
-  4. Output Signal - Both Analog and Digital
+1. Input Voltage - 3.3 – 5V
+2. Output Voltage - 0 – 4.2V
+3. Input Current - 35mA
+4. Output Signal - Both Analog and Digital
 
 * Working : 
 
