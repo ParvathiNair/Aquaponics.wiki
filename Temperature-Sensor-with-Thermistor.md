@@ -1,0 +1,2 @@
+[Sensor Construction](http://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/)(http://www.circuitbasics.com/wp-content/uploads/2015/12/Arduino-Thermistor-Basic-Set-Up.png)
+[Temperature Sensor with Thermistor](https://www.youtube.com/watch?v=-_XkGju35MI&feature=youtu.be)
