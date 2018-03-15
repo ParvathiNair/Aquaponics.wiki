@@ -15,3 +15,7 @@ excellent long-term stability.
 * 4 pins with 0.1" spacing
 
 [DHT11 Datasheet ](https://www.adafruit.com/product/386)
+
+[DHT11_Connection](http://www.circuitbasics.com/how-to-set-up-the-dht11-humidity-sensor-on-an-arduino/)
+
+![](http://www.circuitbasics.com/wp-content/uploads/2015/10/Arduino-DHT11-Tutorial-3-Pin-DHT11-Wiring-Diagram.png)
