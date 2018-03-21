@@ -11,3 +11,5 @@ Materials Needed :
 
 ![](https://cdn.instructables.com/F5O/D77S/I0VOVRVX/F5OD77SI0VOVRVX.LARGE.jpg)
 [Backup Watering System_Theory](http://www.instructables.com/id/Automatic-Plant-Watering-and-Soil-Moisture-Sensing/)
+
+![](https://cdn.instructables.com/F7B/YCKA/IUG0UY9D/F7BYCKAIUG0UY9D.LARGE.jpg)
