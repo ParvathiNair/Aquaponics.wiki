@@ -8,4 +8,6 @@
 
 [Automatic Feeder_Theory](http://www.instructables.com/id/Automatic-Arduino-Pet-Feeder/)
 
+[Fish Feeder - Improved](http://lovelyvee.com/2014/12/13/arudino-automatic-fish-feeder-tutorial/)
+
 ![](https://cdn.instructables.com/FQJ/CAEG/IZ6CJS77/FQJCAEGIZ6CJS77.LARGE.jpg)
